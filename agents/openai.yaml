@@ -1,0 +1,4 @@
+interface:
+  display_name: "Medical Literature Review"
+  short_description: "中文医学文献检索、可复现检索协议、Zotero 导入、全文队列、精读分析与综述写作"
+  default_prompt: "请先确认 Zotero、MinerU 和 LLM wiki 准备情况，然后围绕我的医学研究方向建立 PICO/PFO 框架，生成并确认可复现检索式，严格执行可访问数据库检索，列出不可访问数据库方案，完成筛选和 Zotero 导入准备。"
